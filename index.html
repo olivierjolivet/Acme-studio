@@ -32,6 +32,59 @@
         <a href="#contact">Start a similar project</a>
       </article>
     </section>
+    <section id="services">
+      <h2>Services</h2>
+      <ul>
+        <li>Brand identity</li>
+        <li>Web design</li>
+        <li>Component libraries</li>
+        <li>Design systems</li>
+      </ul>
+    </section><section id="contact">
+  <h2>Start a project</h2>
+  <form>
+    <p>
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" autocomplete="name" required />
+    </p>
+
+    <p>
+      <label for="email">Work email</label>
+      <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-hint" required />
+    </p>
+    <p id="email-hint">Use your company address, not a personal one.</p>
+
+    <p>
+      <label for="service">Service type</label>
+      <select id="service" name="service" required>
+        <option value="">Select a service</option>
+        <option value="brand">Brand identity</option>
+        <option value="web">Web design</option>
+        <option value="support">Design support</option>
+      </select>
+    </p>
+
+    <p>
+      <label for="brief">Project brief</label>
+      <textarea id="brief" name="brief" rows="4" placeholder="Tell us about your project"></textarea>
+    </p>
+
+    <fieldset>
+      <legend>Preferred contact method</legend>
+      <input id="contact-email" name="contact_method" type="radio" value="email" checked />
+      <label for="contact-email">Email</label>
+      <input id="contact-phone" name="contact_method" type="radio" value="phone" />
+      <label for="contact-phone">Phone</label>
+    </fieldset>
+
+    <p>
+      <input id="newsletter" name="newsletter" type="checkbox" value="yes" />
+      <label for="newsletter">Subscribe to our newsletter</label>
+    </p>
+
+    <button type="submit">Send request</button>
+  </form>
+</section>
   </main>
 </body>
 </html>
